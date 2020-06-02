@@ -1,5 +1,3 @@
-# How to use gliderdac
-
 gliderdac code is meant to be run over an entire Slocum glider deployment. While single files can be processed, it is meant to run over a directory with glider data, and at this time, particularly Slocum glider ASCII data. I.e. slocum binary data \*bd files that have been converted through the Teledyne Webb Research utilities `dba2asc` and `dba_merge` to a flight and science merged ASCII file.
 
 The main call to a processing run with the code is to the top level python file: [__ooidba_to_ngdac_profile_nc.py__](https://github.com/s-pearce/gliderdac/blob/master/ooidba_to_ngdac_profile_nc.py)
